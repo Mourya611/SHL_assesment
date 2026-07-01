@@ -316,6 +316,15 @@ def recommendation_reply(constraints: Constraints, recommendations: list[Recomme
     )
 
 
+@app.get("/")
+def root() -> dict[str, str]:
+    return {
+        "service": "SHL Assessment Recommender API",
+        "health": "/health",
+        "chat": "/chat",
+    }
+
+
 @app.get("/health")
 def health() -> dict[str, str]:
     return {"status": "ok"}

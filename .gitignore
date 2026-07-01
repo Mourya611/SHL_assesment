@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 uvicorn.pid
+public_chat_payload.json
+render_create.json
+render_update.json
